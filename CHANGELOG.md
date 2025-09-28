@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0] - 2025-09-28
+- Update German translation
+- Add translation template
+- Add Spanish translation
 ## [1.1.0] - 2025-03-02
 - Add bistro coach
 - Optimize PNGs
